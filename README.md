@@ -16,6 +16,7 @@ Les fichiers sont ajoutés au fur et à mesure que les épisodes sortent.
 | Séance | Dossier | Contenu |
 |---|---|---|
 | 1 — Pourquoi une base de données ? | `Seance_01_Pourquoi_une_base_de_donnees/Fichiers_Excel/` | `Clients.xlsx`, `Commandes.xlsx`, `Produits.xlsx` : les trois fichiers Excel de NovaServices |
+| 1 — Installer MySQL et Workbench (épisode 1.4) | `NovaServicesDB/` | `NovaServicesDB_complet.sql` : toute la base NovaServices en un seul script (tables, données, vues, utilisateurs). Dans Workbench : **File → Open**, puis **Run**. |
 
 ### À savoir sur les fichiers Excel de la séance 1
 
